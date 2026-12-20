@@ -116,6 +116,16 @@ const { Omnesight } = require("@omnesight/sdk");
 
 ---
 
+## AI Coding Agent Skill (`SKILL.md`)
+
+Using Claude Code, Codex, Cursor, or Antigravity? Load [`SKILL.md`](SKILL.md) into your workspace or install it via:
+
+```bash
+npx skills add Omnesight/omnesight-ts
+```
+
+---
+
 ## License
 
 Apache-2.0. Copyright (c) 2026 Omnesight Inc.
